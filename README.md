@@ -4,11 +4,11 @@
 
 Bring a question about your life or work. Answer with Books connects it to original passages from biographies, memoirs, and other books, then brings them together in a reading guide. Install the skill to explore those ideas with your agent.
 
-[Try it on the web](https://answerwithbooks.com/) · [Watch the demo · 56 seconds](https://raw.githubusercontent.com/Crowdlisten/Crowdlisten_books/main/assets/Answerwithbooks.mp4) · [Install the skill](#install-the-skill)
+[Try it on the web](https://answerwithbooks.com/) · [Video demo · 56 seconds](https://raw.githubusercontent.com/Crowdlisten/Crowdlisten_books/main/assets/Answerwithbooks.mp4) · [Install the skill](#install-the-skill)
 
 [![Watch the Answer with Books demo — learn from biographies and apply them to real work](assets/screenshots/landing.jpg)](https://raw.githubusercontent.com/Crowdlisten/Crowdlisten_books/main/assets/Answerwithbooks.mp4)
 
-*Click the preview to watch the 56-second demo with sound.*
+*Click the preview to open or download the 56-second MP4 with sound.*
 
 ## Start with a question
 
