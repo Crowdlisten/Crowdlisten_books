@@ -4,7 +4,11 @@
 
 Bring a question about your life or work. Answer with Books connects it to original passages from biographies, memoirs, and other books, then brings them together in a reading guide. Install the skill to explore those ideas with your agent.
 
-[Try it on the web](https://answerwithbooks.com/) · [Listen to the demo · 56 seconds](https://raw.githubusercontent.com/Crowdlisten/Crowdlisten_books/main/assets/Answerwithbooks.m4a) · [Install the skill](#install-the-skill)
+[Try it on the web](https://answerwithbooks.com/) · [Watch the demo · 56 seconds](https://raw.githubusercontent.com/Crowdlisten/Crowdlisten_books/main/assets/Answerwithbooks.mp4) · [Install the skill](#install-the-skill)
+
+[![Watch the Answer with Books demo — learn from biographies and apply them to real work](assets/screenshots/landing.jpg)](https://raw.githubusercontent.com/Crowdlisten/Crowdlisten_books/main/assets/Answerwithbooks.mp4)
+
+*Click the preview to watch the 56-second demo with sound.*
 
 ## Start with a question
 
@@ -19,6 +23,17 @@ Bring a question about your life or work. Answer with Books connects it to origi
 3. **Use what you learn.** Ask your agent follow-up questions and apply the ideas to your work, with references you can check.
 
 Browse public books and guides without an account. Connect your account to create guides, use your saved readings, or contribute a book.
+
+<table>
+<tr>
+<td width="50%"><a href="assets/screenshots/reading-guide.jpg"><img src="assets/screenshots/reading-guide.jpg" alt="A reading guide connects original passages from Invention and Shoe Dog." /></a></td>
+<td width="50%"><a href="assets/screenshots/agent.jpg"><img src="assets/screenshots/agent.jpg" alt="Bring a reading guide into your agent's context to help with a real task." /></a></td>
+</tr>
+<tr>
+<td><strong>Read across lives.</strong> Original passages, context, and connections.</td>
+<td><strong>Bring it into your work.</strong> Explore the ideas with your agent.</td>
+</tr>
+</table>
 
 ## Install the skill
 
